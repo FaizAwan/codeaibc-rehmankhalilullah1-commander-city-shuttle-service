@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<link rel="preload" as="image" href="assets/img1.webp">
+<title>Commander City Shuttle Service — Book Your Seat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css1.css">
+</head>
+<body class="guest on-welcome">
+
+<div class="app-shell">
+
+<div class="splash" id="splash" role="dialog" aria-label="Commander City Shuttle Service">
+  <button type="button" class="splash-skip" id="splashSkip" data-i18n="splashSkip">Skip</button>
+  <div class="splash-inner">
+    <div class="splash-logo-wrap">
+      <div class="splash-logo"><img src="assets/img2.webp" alt="Commander City logo"></div>
+    </div>
+    <div class="splash-title" data-i18n="title">Commander City Shuttle Service</div>
+    <div class="splash-rule" aria-hidden="true"><i></i></div>
+    <p class="splash-tag" data-i18n="splashTag">Safe, comfortable and on-time Coaster travel — book your seat in advance and travel with peace of mind.</p>
+    <div class="splash-route" aria-hidden="true">
+      <div class="splash-track">
+        <span class="splash-stop from"></span>
+        <span class="splash-bus">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10"/><path d="M4 11h16"/><path d="M4 16h16"/><path d="M7 20v-4M17 20v-4"/><circle cx="7.5" cy="13.5" r=".6" fill="currentColor"/><circle cx="16.5" cy="13.5" r=".6" fill="currentColor"/></svg>
+        </span>
+        <span class="splash-stop to"></span>
+      </div>
+      <div class="splash-route-labels">
+        <span data-i18n="cc">Commander City</span>
+        <span data-i18n="mh">Malir Halt</span>
+      </div>
+    </div>
+    <div class="splash-chips">
+      <span class="splash-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span data-i18n="n1">Advance booking required</span></span>
+      <span class="splash-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span data-i18n="n3">Payment: Easypaisa &amp; App Wallet</span></span>
+      <span class="splash-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span class="num">03000-964828</span></span>
+    </div>
+    <div class="splash-tap" data-i18n="splashTap">Tap anywhere to continue</div>
+  </div>
+  <div class="splash-progress" aria-hidden="true"><div class="splash-progress-bar" id="splashBar"></div></div>
+</div>
+
+<div class="screens" id="screens">
+
+
+<section class="screen intro-screen active" data-screen="intro" aria-label="Welcome">
+<div class="wrap intro-wrap">
+  <div class="intro-top">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" class="on" data-lang-btn="en">English</button>
+      <button type="button" data-lang-btn="ur">اردو</button>
+    </div>
+  </div>
+  <div class="intro-body">
+    <div class="intro-logo"><img src="assets/img2.webp" alt="Commander City logo"></div>
+    <div class="intro-welcome" data-i18n="welcomeTo">Welcome to</div>
+    <h1 class="intro-title" data-i18n="title">Commander City Shuttle Service</h1>
+    <div class="intro-route"><span class="dot"></span><span data-i18n="cc">Commander City</span><span class="swap">⇄</span><span data-i18n="mh">Malir Halt</span></div>
+    <p class="intro-text" data-i18n="introText">Your daily Coaster shuttle between Commander City and Malir Halt.</p>
+    <p class="welcome-facts"><span data-i18n="introF1t">28-seater Coaster</span><span class="wf-dot" aria-hidden="true">·</span><span data-i18n="introF2t">Departures all day</span></p>
+  </div>
+  <div class="intro-bottom">
+    <div class="intro-auth">
+      <button type="button" class="btn btn-sky" id="introPrimaryBtn" data-go="register"><span id="introPrimaryText">Register</span></button>
+      <button type="button" class="btn btn-ghost" id="introLoginBtn" data-go="register"><span id="introLoginText">Login</span></button>
+    </div>
+    <div class="intro-auth-note" data-i18n="authNote">Your mobile number is your wallet number.</div>
+  </div>
+</div>
+</section>
+
+<section class="screen" data-screen="home" aria-label="Home">
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <button type="button" class="menu-btn" data-menu-open aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <a class="callbtn" href="tel:+923000964828">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+        <span class="num">03000-964828</span>
+      </a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" class="on" data-lang-btn="en">English</button>
+        <button type="button" data-lang-btn="ur">اردو</button>
+      </div>
+    </div>
+
+    <div class="hero-main">
+      <div class="logo-badge"><img src="assets/img2.webp" alt="Commander City logo"></div>
+      <h1 data-i18n="title">Commander City Shuttle Service</h1>
+      <p class="sub" data-i18n="subtitle">Book your Coaster seat online in one minute — choose your seat here, send the booking on WhatsApp, and our admin confirms it for you.</p>
+      <div class="route-pill">
+        <span class="dot"></span>
+        <span data-i18n="cc">Commander City</span>
+        <span class="swap">⇄</span>
+        <span data-i18n="mh">Malir Halt</span>
+      </div>
+      <div class="hero-cta">
+        <button type="button" class="btn btn-sky btn-book" data-go="book1" data-i18n="bookBtn">Book Your Seat</button>
+        <button type="button" class="btn btn-ghost" data-go="schedule" data-i18n="schedBtn">View Schedule</button>
+        <button type="button" class="btn btn-ghost" data-go="how">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+          <span data-i18n="howBtn">How to Use</span>
+        </button>
+      </div>
+      <div class="notices">
+        <span class="notice"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span data-i18n="n1">Advance booking required</span></span>
+        <span class="notice"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span data-i18n="n2">Booking WhatsApp:</span>&nbsp;<span class="num">03000-964828</span></span>
+        <span class="notice"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span data-i18n="n3">Payment: Easypaisa &amp; App Wallet</span></span>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="home-tiles">
+    <button type="button" class="home-tile today" data-go="today">
+      <span class="ht-ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+      <span class="ht-main"><h3 data-i18n="todayTitle">Today's departures</h3><p id="homeTodayDate"></p></span>
+      <span class="ht-count"><strong class="num">9</strong><span data-i18n="tripsToday">trips today</span></span>
+    </button>
+    <button type="button" class="home-tile book" data-go="book1">
+      <span class="ht-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4z"/><path d="M13 6v2M13 11v2M13 16v2"/></svg></span>
+      <h3 data-i18n="bookBtn">Book Your Seat</h3><p data-i18n="homeBookSub">Choose date, seat &amp; details</p>
+    </button>
+    <button type="button" class="home-tile" data-go="wallet">
+      <span class="ht-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg></span>
+      <h3 data-i18n="navWallet">Wallet</h3><p data-i18n="homeWalletSub">Balance &amp; add money</p>
+    </button>
+    <button type="button" class="home-tile" data-go="schedule">
+      <span class="ht-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>
+      <h3 data-i18n="navSched">Schedule</h3><p data-i18n="homeSchedSub">Vehicles, drivers &amp; times</p>
+    </button>
+    <button type="button" class="home-tile" data-go="how">
+      <span class="ht-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span>
+      <h3 data-i18n="howBtn">How to Use</h3><p data-i18n="homeHowSub">Easy booking guide</p>
+    </button>
+  </div>
+  <div class="home-info">
+    <span class="notice"><span data-i18n="n1">Advance booking required</span></span>
+    <span class="notice"><span data-i18n="n3">Payment: Easypaisa &amp; App Wallet</span></span>
+    <span class="notice"><span data-i18n="n2">Booking WhatsApp:</span>&nbsp;<span class="num">03000-964828</span></span>
+  </div>
+  <div class="swipe-hint" aria-hidden="true"><span class="sw-arr">&#8592;</span><span data-i18n="swipeHint">Swipe left for next screen, right to go back</span><span class="sw-arr">&#8594;</span></div>
+</main>
+</section>
+
+<section class="screen" data-screen="today" aria-label="Today's departures">
+<div class="wrap">
+  <div class="screen-head">
+      <button type="button" class="back-btn" data-go="home" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="sh-text">
+        <h2 data-i18n="todayTitle">Today's departures</h2>
+        <p data-i18n="todaySub">Choose a direction to see only its 9 shuttle timings for today.</p>
+      </div>
+      <button type="button" class="menu-btn light" data-menu-open aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="lang lang-mini" role="group" aria-label="Language">
+        <button type="button" class="on" data-lang-btn="en">EN</button>
+        <button type="button" data-lang-btn="ur">اردو</button>
+      </div>
+    </div>
+  <div class="card dep-card">
+      <div class="dep-head">
+        <div>
+          <h2 data-i18n="todayTitle">Today's departures</h2>
+          <p id="homeDate"></p>
+        </div>
+        <span class="dep-count"><strong class="num">9</strong><span data-i18n="tripsToday">trips today</span></span>
+      </div>
+      <p class="dep-note" id="depNote" hidden></p>
+      <div class="dep-dir-btns" role="group" aria-label="Direction">
+        <button type="button" class="dep-dir-btn on" id="depDirCC" aria-pressed="true"><span data-i18n="cc">Commander City</span><span class="dd-arrow" aria-hidden="true">&#8594;</span><span data-i18n="mh">Malir Halt</span></button>
+        <button type="button" class="dep-dir-btn" id="depDirMH" aria-pressed="false"><span data-i18n="mh">Malir Halt</span><span class="dd-arrow" aria-hidden="true">&#8594;</span><span data-i18n="cc">Commander City</span></button>
+      </div>
+      <div class="dep-times" id="depTimes"></div>
+  </div>
+</div>
+</section>
+
+<section class="screen" data-screen="book1" aria-label="Book — trip details">
+<div class="wrap">
+  <div class="screen-head">
+      <button type="button" class="back-btn" data-go="home" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="sh-text">
+        <h2 data-i18n="bookTitle">Book your seat</h2>
+        <p data-i18n="step1Sub">Choose your travel date, direction and departure time.</p>
+      </div>
+      <button type="button" class="menu-btn light" data-menu-open aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="lang lang-mini" role="group" aria-label="Language">
+        <button type="button" class="on" data-lang-btn="en">EN</button>
+        <button type="button" data-lang-btn="ur">اردو</button>
+      </div>
+    </div>
+  <div class="stepper">
+      <ol><li class="current"><span class="sdot num">1</span><span data-i18n="stepTrip">Trip</span></li><li class=""><span class="sdot num">2</span><span data-i18n="stepSeat">Seat</span></li><li class=""><span class="sdot num">3</span><span data-i18n="stepDetails">Details</span></li></ol>
+      <span class="step-count"><span data-i18n="stepWord">Step</span> <span class="num">1</span> <span data-i18n="ofWord">of</span> <span class="num">3</span></span>
+    </div>
+  <div class="card">
+        <div class="field">
+          <label for="dateInput"><span class="step-tag num">1</span><span data-i18n="fDate">Travel date</span></label>
+          <input type="date" id="dateInput">
+          <div class="err-msg" id="dateErr" data-i18n="dateErr">Please choose your travel date.</div>
+        </div>
+
+        <div class="field">
+          <span class="flabel"><span class="step-tag num">2</span><span data-i18n="fDir">Direction</span></span>
+          <div class="dir-toggle">
+            <button type="button" class="dir-btn on" id="dirCC">
+              <span class="from" data-i18n="from">From</span>
+              <div class="to"><span data-i18n="cc">Commander City</span> → <span data-i18n="mh">Malir Halt</span></div>
+            </button>
+            <button type="button" class="dir-btn" id="dirMH">
+              <span class="from" data-i18n="from">From</span>
+              <div class="to"><span data-i18n="mh">Malir Halt</span> → <span data-i18n="cc">Commander City</span></div>
+            </button>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="flabel"><span class="step-tag num">3</span><span data-i18n="fTime">Departure time</span></span>
+          <div class="trips" id="tripList"></div>
+          <div class="hint" data-i18n="timeHint">Times are from the current schedule. Vehicle and driver are shown with each departure.</div>
+        </div>
+  </div>
+  <div class="action-bar">
+      <button type="button" class="btn btn-back" data-go="home"><span class="arr">&#8249;</span><span data-i18n="backBtn">Back</span></button>
+      <button type="button" class="btn btn-sky btn-next" data-next><span data-i18n="nextBtn">Next</span><span class="arr">&#8250;</span></button>
+    </div>
+</div>
+</section>
+
+<section class="screen" data-screen="book2" aria-label="Book — choose seat">
+<div class="wrap">
+  <div class="screen-head">
+      <button type="button" class="back-btn" data-go="book1" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="sh-text">
+        <h2 data-i18n="chooseSeatTitle">Choose your seat</h2>
+        <p class="trip-info" id="tripInfo2"></p>
+      </div>
+      <button type="button" class="menu-btn light" data-menu-open aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="lang lang-mini" role="group" aria-label="Language">
+        <button type="button" class="on" data-lang-btn="en">EN</button>
+        <button type="button" data-lang-btn="ur">اردو</button>
+      </div>
+    </div>
+  <div class="stepper">
+      <ol><li class="done"><span class="sdot num">&#10003;</span><span data-i18n="stepTrip">Trip</span></li><li class="current"><span class="sdot num">2</span><span data-i18n="stepSeat">Seat</span></li><li class=""><span class="sdot num">3</span><span data-i18n="stepDetails">Details</span></li></ol>
+      <span class="step-count"><span data-i18n="stepWord">Step</span> <span class="num">2</span> <span data-i18n="ofWord">of</span> <span class="num">3</span></span>
+    </div>
+  <div class="card">
+        <div class="field">
+          <span class="flabel"><span data-i18n="fSeat">Select your seat(s) — 28-seater Coaster</span></span>
+          <div class="seat-note" data-i18n="seatNote">Tap the green seats you want. Red seats are booked and cannot be selected. If your own seat is booked, your name is written on that seat.</div>
+          <div class="own-seat-banner" id="ownSeatBanner" role="status" hidden></div>
+          <div class="bus" aria-label="Seat map">
+            <div class="bus-front">
+              <span data-i18n="front">FRONT</span>
+              <span class="wheel" aria-hidden="true"></span>
+            </div>
+            <div class="seat-rows" id="seatRows"></div>
+          </div>
+          <div class="legend">
+            <span><i class="sw av"></i><span data-i18n="legAvail">Available</span></span>
+            <span><i class="sw sl"></i><span data-i18n="legSel">Selected</span></span>
+            <span><i class="sw bk"></i><span data-i18n="legBooked">Booked</span></span>
+            <span><i class="sw yours"></i><span data-i18n="legYours">Your seat</span></span>
+          </div>
+          <div class="err-msg" id="seatErr" data-i18n="seatErr">Please select at least one seat.</div>
+        </div>
+  </div>
+  <div class="action-bar">
+      <button type="button" class="btn btn-back" data-go="book1"><span class="arr">&#8249;</span><span data-i18n="backBtn">Back</span></button>
+      <button type="button" class="btn btn-sky btn-next" data-next><span data-i18n="nextBtn">Next</span><span class="arr">&#8250;</span></button>
+    </div>
+</div>
+</section>
+
+<section class="screen" data-screen="book3" aria-label="Book — passenger details">
+<div class="wrap">
+  <div class="screen-head">
+      <button type="button" class="back-btn" data-go="book2" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="sh-text">
+        <h2 data-i18n="detailsTitle">Passenger details</h2>
+        <p class="trip-info" id="tripInfo3"></p>
+      </div>
+      <button type="button" class="menu-btn light" data-menu-open aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="lang lang-mini" role="group" aria-label="Language">
+        <button type="button" class="on" data-lang-btn="en">EN</button>
+        <button type="button" data-lang-btn="ur">اردو</button>
+      </div>
+    </div>
+  <div class="stepper">
+      <ol><li class="done"><span class="sdot num">&#10003;</span><span data-i18n="stepTrip">Trip</span></li><li class="done"><span class="sdot num">&#10003;</span><span data-i18n="stepSeat">Seat</span></li><li class="current"><span class="sdot num">3</span><span data-i18n="stepDetails">Details</span></li></ol>
+      <span class="step-count"><span data-i18n="stepWord">Step</span> <span class="num">3</span> <span data-i18n="ofWord">of</span> <span class="num">3</span></span>
+    </div>
+  <div class="card">
+        <div class="field">
+          <label for="nameInput"><span data-i18n="fName">Passenger full name</span></label>
+          <input type="text" id="nameInput" autocomplete="name" data-i18n-ph="namePh" placeholder="e.g. Muhammad Ahmed">
+          <div class="err-msg" id="nameErr" data-i18n="nameErr">Please enter the passenger name.</div>
+        </div>
+
+        <div class="field">
+          <label for="phoneInput"><span data-i18n="fPhone">Mobile number (WhatsApp)</span></label>
+          <input type="tel" id="phoneInput" autocomplete="tel" inputmode="tel" placeholder="03XX-XXXXXXX" dir="ltr">
+          <div class="err-msg" id="phoneErr" data-i18n="phoneErr">Please enter a valid mobile number.</div>
+        </div>
+
+        <div class="field">
+          <span class="flabel"><span data-i18n="payMethod">Payment method</span></span>
+          <div class="pay-toggle">
+            <button type="button" class="pay-btn" id="payWalletBtn" aria-pressed="false">
+              <span class="pb-t"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg><span data-i18n="payWallet">Pay from Wallet</span></span>
+              <span class="pb-s" id="payWalletSub">Balance: Rs 0</span>
+            </button>
+            <button type="button" class="pay-btn on" id="payEasypaisaBtn" aria-pressed="true">
+              <span class="pb-t"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span data-i18n="payEasypaisa">Easypaisa slip</span></span>
+              <span class="pb-s" data-i18n="payEasypaisaSub">Transaction ID + slip picture</span>
+            </button>
+          </div>
+          <div class="wallet-pay-box" id="walletPayBox" hidden style="margin-top:10px">
+            <div class="wp-row"><span class="wp-num" id="wpNum"></span><span class="wp-bal num" id="wpBal">Rs 0</span></div>
+            <p id="wpNote"></p>
+            <div id="wpFareWrap" style="margin-top:9px">
+              <label for="wpFare" style="display:block;font-size:12px;font-weight:800;color:#bcd7f5;margin-bottom:5px"><span data-i18n="fareLabel">Fare amount (Rs) — as told by admin</span></label>
+              <input type="tel" id="wpFare" inputmode="numeric" dir="ltr" placeholder="0" style="min-height:42px;padding:9px 12px">
+              <div class="wp-remaining num" id="wpRemaining" hidden></div>
+              <div class="err-msg" id="wpFareErr" style="color:#ffb4ab"></div>
+            </div>
+            <button type="button" class="btn btn-sky" id="wpActionBtn" data-go="wallet"></button>
+          </div>
+          <div class="err-msg" id="payErr"></div>
+        </div>
+
+        <div class="field" id="txnField">
+          <label for="txnInput"><span data-i18n="fTxn">Easypaisa transaction ID</span> <span style="color:var(--muted);font-weight:600" data-i18n="optional">(optional)</span></label>
+          <input type="text" id="txnInput" inputmode="numeric" dir="ltr" data-i18n-ph="txnPh" placeholder="If you have already paid">
+          <div class="hint" data-i18n="txnHint">If you have not paid yet, leave this empty — the admin will share the fare and Easypaisa account on WhatsApp.</div>
+        </div>
+
+        <div class="field" id="slipField" style="margin-bottom:0">
+          <span class="flabel"><span data-i18n="fSlip">Upload Easypaisa transaction slip</span> <span style="color:var(--muted);font-weight:600" data-i18n="optional">(optional)</span></span>
+          <div class="slip-box" id="slipBox">
+            <div class="slip-empty" id="slipEmpty">
+              <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.6"/><path d="m21 15-4.6-4.6L6 21"/></svg>
+              <p data-i18n="slipHint">Attach a photo or screenshot of your Easypaisa payment slip so the admin can verify your payment quickly.</p>
+              <div class="slip-btns">
+                <button type="button" class="slip-btn" id="slipGalleryBtn">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.6"/><path d="m21 15-4.6-4.6L6 21"/></svg>
+                  <span data-i18n="slipGallery">Choose picture</span>
+                </button>
+                <button type="button" class="slip-btn" id="slipCameraBtn">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                  <span data-i18n="slipCamera">Take photo</span>
+                </button>
+              </div>
+            </div>
+            <div class="slip-preview" id="slipPreview" hidden>
+              <img id="slipImg" alt="Easypaisa transaction slip">
+              <div class="slip-meta">
+                <strong id="slipName"></strong>
+                <span id="slipSize" class="num"></span>
+                <div class="slip-btns">
+                  <button type="button" class="slip-btn" id="slipReplaceBtn" data-i18n="slipReplace">Replace</button>
+                  <button type="button" class="slip-btn danger" id="slipRemoveBtn" data-i18n="slipRemove">Remove</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <input type="file" id="slipGallery" accept="image/*" hidden>
+          <input type="file" id="slipCamera" accept="image/*" capture="environment" hidden>
+          <div class="err-msg" id="slipErr"></div>
+          <div class="slip-note" id="slipNote" hidden></div>
+        </div>
+  </div>
+      <aside class="card summary" aria-label="Booking summary">
+        <h3><img src="assets/img2.webp" alt=""><span data-i18n="sumTitle">Booking summary</span></h3>
+        <div class="confirmed-box" id="confirmedBox" role="status" hidden></div>
+        <div>
+          <div class="sum-row"><span class="k" data-i18n="sumDate">Date</span><span class="v" id="sumDate">—</span></div>
+          <div class="sum-row"><span class="k" data-i18n="sumRoute">Route</span><span class="v" id="sumRoute">—</span></div>
+          <div class="sum-row"><span class="k" data-i18n="sumTime">Departure</span><span class="v num" id="sumTime">—</span></div>
+          <div class="sum-row"><span class="k" data-i18n="sumVeh">Vehicle</span><span class="v latin" id="sumVeh">—</span></div>
+          <div class="sum-row"><span class="k" data-i18n="sumDrv">Driver</span><span class="v" id="sumDrv">—</span></div>
+          <div class="sum-row"><span class="k" data-i18n="sumSeats">Seat number(s)</span><span class="v num" id="sumSeats">—</span></div>
+          <div class="sum-row"><span class="k" data-i18n="sumPax">Passengers</span><span class="v num" id="sumPax">—</span></div>
+          <div class="sum-row"><span class="k" data-i18n="sumName">Passenger</span><span class="v" id="sumName">—</span></div>
+        </div>
+
+        <button type="button" class="btn btn-wa btn-submit" id="submitBtn">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+          <span data-i18n="submitBtn">Submit Booking on WhatsApp</span>
+        </button>
+        <div class="submit-hint" data-i18n="submitHint">Opens WhatsApp with your booking ready to send to 03000-964828.</div>
+        <div class="submit-status" id="submitStatus" role="status" aria-live="polite" hidden></div>
+      </aside>
+  <div class="action-bar">
+      <button type="button" class="btn btn-back" data-go="book2"><span class="arr">&#8249;</span><span data-i18n="backBtn">Back</span></button>
+      <button type="button" class="btn btn-wa btn-next js-submit"><span data-i18n="submitBtn">Submit Booking on WhatsApp</span></button>
+    </div>
+</div>
+</section>
+
+
+<section class="screen" data-screen="register" aria-label="Register">
+<div class="wrap reg-wrap">
+  <div class="screen-head">
+      <button type="button" class="back-btn" id="regBackBtn" data-go="intro" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="sh-text">
+        <h2 id="authHeadTitle">Register</h2>
+        <p id="authHeadSub">Registration is with your mobile number only.</p>
+      </div>
+      <div class="lang lang-mini" role="group" aria-label="Language">
+        <button type="button" class="on" data-lang-btn="en">EN</button>
+        <button type="button" data-lang-btn="ur">اردو</button>
+      </div>
+    </div>
+  <div class="card reg-card">
+    <div class="reg-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+    <h2 id="authCardTitle">Register</h2>
+    <p class="reg-explain" id="authExplain">Your mobile number is your account and your wallet number. Register once, keep money in your wallet, and pay for seats from the wallet.</p>
+    <div class="reg-success" id="regSuccess" role="status" aria-live="polite" hidden></div>
+    <div class="field" id="regNameField">
+      <label for="regName"><span data-i18n="fName">Passenger full name</span></label>
+      <input type="text" id="regName" autocomplete="name" data-i18n-ph="namePh" placeholder="e.g. Muhammad Ahmed">
+      <div class="err-msg" id="regNameErr" data-i18n="nameErr">Please enter the passenger name.</div>
+    </div>
+    <div class="field">
+      <label for="regPhone"><span data-i18n="fPhone">Mobile number (WhatsApp)</span></label>
+      <input type="tel" id="regPhone" autocomplete="tel" inputmode="tel" placeholder="03XX-XXXXXXX" dir="ltr">
+      <div class="err-msg" id="regPhoneErr" data-i18n="phoneErr">Please enter a valid mobile number.</div>
+    </div>
+    <div class="err-msg" id="loginErr" role="alert"></div>
+    <div class="reg-note" id="authNote">This same mobile number will be your wallet number. Money you add stays in the wallet on this number.</div>
+    <button type="button" class="btn btn-sky" id="regBtn" style="width:100%"><span id="regBtnText">Register &amp; Create Wallet</span></button>
+    <div class="reg-actions" id="regActions" hidden>
+      <button type="button" class="btn btn-wa" data-go="wallet" data-i18n="navWallet">Wallet</button>
+      <button type="button" class="btn btn-sky" data-go="book1" data-i18n="bookBtn">Book Your Seat</button>
+    </div>
+    <button type="button" class="reg-change" id="regChangeBtn" data-i18n="changeNumber" hidden>Use a different mobile number</button>
+  </div>
+</div>
+</section>
+
+<section class="screen" data-screen="wallet" aria-label="Wallet">
+<div class="wrap">
+  <div class="screen-head">
+      <button type="button" class="back-btn" data-go="home" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="sh-text">
+        <h2 data-i18n="walletTitle">My Wallet</h2>
+        <p data-i18n="walletSub">Your mobile number is your wallet number.</p>
+      </div>
+      <button type="button" class="menu-btn light" data-menu-open aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="lang lang-mini" role="group" aria-label="Language">
+        <button type="button" class="on" data-lang-btn="en">EN</button>
+        <button type="button" data-lang-btn="ur">اردو</button>
+      </div>
+    </div>
+  <div class="wallet-bal-card">
+    <div class="wb-label" data-i18n="walletBalance">Wallet balance</div>
+    <div class="wb-amount num" id="wbAmount">Rs 0</div>
+    <div class="wb-row">
+      <div class="wb-num"><span data-i18n="yourWalletNumber">Wallet number (your mobile)</span><strong class="num" id="wbNumber">—</strong></div>
+      <div class="wb-name" id="wbName"></div>
+    </div>
+  </div>
+  <div class="wallet-guest" id="walletGuest" hidden>
+    <span data-i18n="walletGuestText">You are not registered yet. Register with your mobile number first — that same number becomes your wallet.</span>
+    <button type="button" class="btn btn-sky" data-go="register" data-i18n="registerTitle">Register</button>
+  </div>
+  <div class="card addmoney-card" id="addMoneyCard">
+    <h3 data-i18n="addMoney">Add Money</h3>
+    <p class="am-instr" data-i18n="addMoneyInstr">Pay by Easypaisa, enter amount + transaction ID and attach the slip. Balance adds automatically — admin verifies the slip on WhatsApp.</p>
+    <div class="am-grid">
+      <div class="field">
+        <label for="amAmount"><span data-i18n="amountLabel">Amount (Rs)</span></label>
+        <input type="tel" id="amAmount" inputmode="numeric" dir="ltr" placeholder="500">
+        <div class="am-chips">
+          <button type="button" class="am-chip num" data-amt="500">500</button>
+          <button type="button" class="am-chip num" data-amt="1000">1000</button>
+          <button type="button" class="am-chip num" data-amt="2000">2000</button>
+        </div>
+        <div class="err-msg" id="amAmountErr" data-i18n="amountErr">Please enter a valid amount.</div>
+      </div>
+      <div class="field">
+        <label for="amTxn"><span data-i18n="fTxn">Easypaisa transaction ID</span></label>
+        <input type="text" id="amTxn" inputmode="numeric" dir="ltr" data-i18n-ph="txnPh" placeholder="If you have already paid">
+        <div class="err-msg" id="amTxnErr" data-i18n="amTxnErr">Please enter the Easypaisa transaction ID.</div>
+      </div>
+    </div>
+    <div class="field" style="margin-bottom:11px">
+      <span class="flabel"><span data-i18n="fSlip">Upload Easypaisa transaction slip</span> <span style="color:#c0392b;font-weight:800">*</span></span>
+      <div class="slip-box" id="wSlipBox">
+        <div class="slip-empty" id="wSlipEmpty">
+          <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.6"/><path d="m21 15-4.6-4.6L6 21"/></svg>
+          <p data-i18n="slipHint">Attach a photo or screenshot of your Easypaisa payment slip so the admin can verify your payment quickly.</p>
+          <div class="slip-btns">
+            <button type="button" class="slip-btn" id="wSlipGalleryBtn"><span data-i18n="slipGallery">Choose picture</span></button>
+            <button type="button" class="slip-btn" id="wSlipCameraBtn"><span data-i18n="slipCamera">Take photo</span></button>
+          </div>
+        </div>
+        <div class="slip-preview" id="wSlipPreview" hidden>
+          <img id="wSlipImg" alt="Easypaisa transaction slip">
+          <div class="slip-meta">
+            <strong id="wSlipName"></strong>
+            <span id="wSlipSize" class="num"></span>
+            <div class="slip-btns">
+              <button type="button" class="slip-btn" id="wSlipReplaceBtn" data-i18n="slipReplace">Replace</button>
+              <button type="button" class="slip-btn danger" id="wSlipRemoveBtn" data-i18n="slipRemove">Remove</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <input type="file" id="wSlipGallery" accept="image/*" hidden>
+      <input type="file" id="wSlipCamera" accept="image/*" capture="environment" hidden>
+      <div class="err-msg" id="wSlipErr"></div>
+      <div class="slip-note" id="wSlipNote" hidden></div>
+    </div>
+    <button type="button" class="btn btn-wa" id="addMoneyBtn" style="width:100%"><span data-i18n="addMoneyBtn">Send Request on WhatsApp</span></button>
+    <div class="submit-status" id="amStatus" role="status" aria-live="polite" hidden></div>
+  </div>
+  <div class="card history-card">
+    <div class="history-head"><h3 data-i18n="historyTitle">Transaction history</h3><span class="history-7" data-i18n="history7">Last 7 days</span></div>
+    <div class="history-list" id="historyList"></div>
+  </div>
+</div>
+</section>
+
+<section class="screen" data-screen="schedule" aria-label="Schedule">
+<div class="wrap">
+  <div class="screen-head">
+      <button type="button" class="back-btn" data-go="home" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="sh-text">
+        <h2 data-i18n="schedTitle">Transport schedule</h2>
+        <p data-i18n="schedSub">Current departures between Commander City and Malir Halt. Advance booking is required for every trip.</p>
+      </div>
+      <button type="button" class="menu-btn light" data-menu-open aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="lang lang-mini" role="group" aria-label="Language">
+        <button type="button" class="on" data-lang-btn="en">EN</button>
+        <button type="button" data-lang-btn="ur">اردو</button>
+      </div>
+    </div>
+  <div class="card sched-card">
+      <div class="sched-head">
+        <img src="assets/img2.webp" alt="Commander City logo">
+        <div>
+          <h3 data-i18n="title">Commander City Shuttle Service</h3>
+          <p><span data-i18n="schedRef">Reference schedule</span>: <span class="num">19-12-2026</span> · <span data-i18n="saturday">Saturday</span></p>
+        </div>
+      </div>
+      <div id="schedList"></div>
+    </div>
+  <div class="action-bar">
+    <button type="button" class="btn btn-sky btn-next" data-go="book" data-i18n="bookBtn">Book Your Seat</button>
+  </div>
+</div>
+</section>
+
+<section class="screen" data-screen="how" aria-label="How to Use">
+<div class="wrap">
+  <div class="screen-head">
+      <button type="button" class="back-btn" data-go-back-how aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="sh-text">
+        <h2 data-i18n="howTitle">How to Use</h2>
+        <p data-i18n="howSub">Follow these easy steps to book your seat. Final approval is always given by our admin on WhatsApp.</p>
+      </div>
+      <button type="button" class="menu-btn light" data-menu-open aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="lang lang-mini" role="group" aria-label="Language">
+        <button type="button" class="on" data-lang-btn="en">EN</button>
+        <button type="button" data-lang-btn="ur">اردو</button>
+      </div>
+    </div>
+  <div class="card how-card">
+    <ol class="how-steps">
+      <li><span class="n num">1</span><div><h3 data-i18n="g1t">Choose date, direction &amp; time</h3><p data-i18n="g1p">Pick your travel date, then the direction — Commander City to Malir Halt or Malir Halt to Commander City — and your departure time.</p></div></li>
+      <li><span class="n num">2</span><div><h3 data-i18n="g2t">Select your seat</h3><p data-i18n="g2p">Tap your preferred green seat(s) on the 28-seater Coaster map — your selected seat turns blue. Red seats are booked and cannot be selected, and no name is shown on them to others. Only you, logged in with your own ID, see your own name written on your own booked seat.</p></div></li>
+      <li><span class="n num">3</span><div><h3 data-i18n="g3t">Enter name &amp; mobile number</h3><p data-i18n="g3p">Write the passenger's full name and WhatsApp mobile number so the admin can contact you.</p></div></li>
+      <li><span class="n num">4</span><div><h3 data-i18n="g4t">Submit booking on WhatsApp</h3><p data-i18n="g4p">Tap the green button — WhatsApp opens with your complete booking already written. Just press send.</p></div></li>
+      <li><span class="n num">5</span><div><h3 data-i18n="g5t">Send Easypaisa payment screenshot</h3><p data-i18n="g5p">The admin shares the fare and Easypaisa account on WhatsApp. After paying, send the payment screenshot in the same chat.</p></div></li>
+      <li><span class="n num">6</span><div><h3 data-i18n="g6t">Wait for admin approval</h3><p data-i18n="g6p">The admin checks seat availability and your payment, then confirms on WhatsApp. Your booking is confirmed only after this approval.</p></div></li>
+    </ol>
+    <div class="how-note" data-i18n="howNote">Advance booking required · Payment: Easypaisa &amp; App Wallet · Booking WhatsApp: 03000-964828</div>
+    <button type="button" class="btn btn-sky how-done" id="howDone" data-i18n="howDone">Got it</button>
+  </div>
+</div>
+</section>
+
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="drawer" id="drawer" aria-label="Side menu" aria-hidden="true">
+  <div class="drawer-head">
+    <span class="d-logo"><img src="assets/img2.webp" alt="Commander City logo"></span>
+    <h2 data-i18n="title">Commander City Shuttle Service</h2>
+    <p><span data-i18n="cc">Commander City</span> ⇄ <span data-i18n="mh">Malir Halt</span></p>
+    <button type="button" class="drawer-close" id="drawerClose" aria-label="Close menu">&#10005;</button>
+  </div>
+  <div class="drawer-body">
+    <div class="drawer-sec" data-i18n="menuTitle">Menu</div>
+    <button type="button" class="drawer-item" data-go="home" data-menu-nav="home">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+      <span class="d-main"><span data-i18n="navHome">Home</span><span class="d-sub" data-i18n="cc">Commander City</span></span>
+    </button>
+    <button type="button" class="drawer-item" data-go="today" data-menu-nav="today">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+      <span class="d-main"><span data-i18n="todayTitle">Today's departures</span><span class="d-sub" data-i18n="menuTodaySub">All 9 departures, both directions</span></span>
+    </button>
+    <button type="button" class="drawer-item book-cta" data-go="book" data-menu-nav="book">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4z"/><path d="M13 6v2M13 11v2M13 16v2"/></svg>
+      <span class="d-main"><span data-i18n="bookBtn">Book Your Seat</span><span class="d-sub" data-i18n="menuBookSub">Date, seat &amp; details in 3 steps</span></span>
+    </button>
+    <button type="button" class="drawer-item" data-go="schedule" data-menu-nav="schedule">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+      <span class="d-main"><span data-i18n="navSched">Schedule</span><span class="d-sub" data-i18n="menuSchedSub">All departures, vehicles &amp; drivers</span></span>
+    </button>
+    <button type="button" class="drawer-item" data-go="how" data-menu-nav="how">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+      <span class="d-main" data-i18n="howBtn">How to Use</span>
+    </button>
+
+    <div class="drawer-sec" data-i18n="menuAccount">My Account &amp; Wallet</div>
+    <button type="button" class="drawer-profile" id="drawerProfile" data-go="register">
+      <span class="dp-ava" id="dpAva">?</span>
+      <span class="dp-main"><strong id="dpName">Register with mobile number</strong><span class="num" id="dpPhone"></span></span>
+      <span class="dp-bal num" id="dpBal"></span>
+    </button>
+    <button type="button" class="drawer-item" data-go="wallet" data-menu-nav="wallet">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg>
+      <span class="d-main"><span data-i18n="navWallet">Wallet</span><span class="d-sub" data-i18n="menuWalletSub">Balance, add money &amp; history</span></span>
+    </button>
+    <button type="button" class="drawer-item" id="drawerRegisterBtn" data-go="register" data-menu-nav="register">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+      <span class="d-main"><span data-i18n="registerTitle">Register</span><span class="d-sub" data-i18n="menuRegisterSub">Mobile number = wallet number</span></span>
+    </button>
+
+    <div class="drawer-sec" data-i18n="menuDrivers">Drivers &amp; Vehicles</div>
+    <div class="drv-row"><div class="dv"><strong data-i18n="drvSajid">Sajid Khan</strong><span><span data-i18n="coaster">Coaster</span> <span class="latin">JG-0864</span></span></div><a class="num" href="tel:+923322929981">03322929981</a></div>
+    <div class="drv-row"><div class="dv"><strong data-i18n="drvAmir">Amir</strong><span><span data-i18n="coaster">Coaster</span> <span class="latin">JG-2060</span></span></div><a class="num" href="tel:+923002504557">0300-2504557</a></div>
+    <div class="drv-row"><div class="dv"><strong data-i18n="drvSarwar">Sarwar</strong><span><span data-i18n="coaster">Coaster</span> <span class="latin">AAFU-258</span></span></div><a class="num" href="tel:+923128779548">0312-8779548</a></div>
+
+    <div class="drawer-sec" data-i18n="menuContact">WhatsApp / Contact</div>
+    <a class="drawer-item wa-item" href="https://wa.me/923000964828?text=Assalamualaikum%2C%20mujhe%20Commander%20City%20Shuttle%20Service%20ki%20booking%20ke%20baray%20mein%20maloomat%20chahiye." target="_blank" rel="noopener">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+      <span class="d-main"><span data-i18n="waBtn">Chat on WhatsApp</span><span class="d-sub num">03000-964828</span></span>
+    </a>
+    <a class="drawer-item" href="tel:+923000964828">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+      <span class="d-main"><span data-i18n="callBtn">Call us</span><span class="d-sub num">03000-964828</span></span>
+    </a>
+
+    <div class="drawer-sec" data-i18n="menuLang">Language / زبان</div>
+    <div class="drawer-lang" role="group" aria-label="Language">
+      <button type="button" class="on" data-lang-btn="en">English</button>
+      <button type="button" data-lang-btn="ur">اردو</button>
+    </div>
+    <p class="drawer-foot"><span data-i18n="n1">Advance booking required</span> · <span data-i18n="n3">Payment: Easypaisa &amp; App Wallet</span></p>
+  </div>
+</aside>
+
+<nav class="bottomnav" aria-label="App navigation">
+  <button type="button" class="nav-item on" data-go="home" data-nav="home" aria-current="page">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+    <span data-i18n="navHome">Home</span>
+  </button>
+  <button type="button" class="nav-item" data-go="book" data-nav="book">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4z"/><path d="M13 6v2M13 11v2M13 16v2"/></svg>
+    <span data-i18n="navBook">Book</span>
+  </button>
+  <button type="button" class="nav-item" data-go="wallet" data-nav="wallet">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg>
+    <span data-i18n="navWallet">Wallet</span>
+  </button>
+  <button type="button" class="nav-item" data-go="schedule" data-nav="schedule">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+    <span data-i18n="navSched">Schedule</span>
+  </button>
+  <button type="button" class="nav-item" data-go="how" data-nav="how">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+    <span data-i18n="navHow">How to Use</span>
+  </button>
+</nav>
+</div>
+
+<script src="assets/js1.js"></script>
+</body>
+</html>

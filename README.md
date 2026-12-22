@@ -1,2 +1,5 @@
-# codeaibc-rehmankhalilullah1-commander-city-shuttle-service
-Commander City Shuttle Service by Rehman Khalilullah
+# Commander City Shuttle Service
+
+Built by **Rehman Khalilullah** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/rehmankhalilullah1/commander-city-shuttle-service/
